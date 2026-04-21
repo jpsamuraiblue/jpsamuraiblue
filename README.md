@@ -1,19 +1,18 @@
 # 👋 Hi, I'm Jan Piert
 
-🚀 Senior Software Engineer | eCommerce Specialist | Data & DevOps Engineer
+🚀 Software Engineer | eCommerce Systems | Data & DevOps
 
 ---
 
 ## 💼 About Me
 
-I design and build scalable, high-performance systems focused on **eCommerce platforms**, **data-driven architectures**, and **cloud-native solutions**.
+I build **scalable backend systems and eCommerce architectures** focused on performance, reliability, and real-world business impact.
 
-I specialize in:
+My work combines:
 
-* Building end-to-end eCommerce systems (backend, integrations, payments)
-* Designing data pipelines and real-time processing
-* Implementing CI/CD and DevOps practices
-* Optimizing performance and scalability in production environments
+* Backend engineering (Java, Node.js)
+* Data processing & system optimization
+* DevOps automation and cloud deployments
 
 ---
 
@@ -21,61 +20,61 @@ I specialize in:
 
 ### 👨‍💻 Backend
 
-* Java (Spring Boot)
+* Java (Spring Boot) — REST APIs, layered architecture
 * Node.js (Express, NestJS)
-* REST APIs & Microservices
+* Microservices & API design
 
-### 🛒 eCommerce
+### 🛒 eCommerce Systems
 
 * Payment integrations (Stripe, PayPal)
-* Order management systems
-* Inventory & logistics flows
-* High-concurrency transaction handling
+* Order lifecycle management
+* Inventory synchronization
+* Transaction consistency & concurrency handling
 
-### 📊 Data Engineering
+### 📊 Data
 
-* ETL pipelines
-* SQL / NoSQL databases
-* Data modeling & optimization
-* Real-time processing
+* SQL / NoSQL (PostgreSQL, MongoDB)
+* Data modeling & query optimization
+* ETL processes and data pipelines
 
 ### ⚙️ DevOps
 
-* Docker & Kubernetes
+* Docker (containerization)
 * CI/CD pipelines (GitHub Actions, Jenkins)
-* Cloud (AWS / GCP)
-* Monitoring & logging
+* Linux environments
+* Basic cloud deployments (AWS / GCP)
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Projects
 
-### 🛒 E-Commerce Platform
+### 🛒 eCommerce API (Spring Boot)
 
-* Scalable backend handling thousands of concurrent users
-* Payment gateway integrations
-* Inventory synchronization system
+* REST API for product, order, and user management
+* Layered architecture (controller, service, repository)
+* CRUD operations with relational database
+* Ready for CI/CD integration
 
-### 📊 Data Pipeline System
+### ⚙️ CI/CD Pipeline (Jenkins)
 
-* Automated ETL processes
-* Real-time analytics dashboards
-* Optimized database performance
+* Automated build and test pipeline
+* Integration with GitHub repositories
+* Foundation for automated deployments
 
-### ⚙️ DevOps Automation
+### 📊 Data Processing
 
-* CI/CD pipelines for microservices
-* Containerized deployments with Docker & Kubernetes
-* Infrastructure as Code
+* Basic ETL workflows
+* Structured data handling and transformation
+* Query optimization for performance
 
 ---
 
-## 📈 What I Bring
+## 📈 What I Focus On
 
-* Clean, maintainable, production-ready code
-* System design thinking (scalability, reliability)
-* Strong debugging and performance optimization skills
-* Business-oriented development (not just code)
+* Writing clean, maintainable backend code
+* Understanding how systems behave under load
+* Improving performance step by step
+* Building things that actually work in production
 
 ---
 
@@ -86,6 +85,7 @@ I specialize in:
 
 ---
 
-## ⚡ Fun Fact
+## ⚡ Note
 
-I don’t just write code — I build systems that scale.
+I’m continuously improving my skills in system design, cloud, and scalable architectures.
+
